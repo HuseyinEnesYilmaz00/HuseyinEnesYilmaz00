@@ -32,7 +32,6 @@ Building useful things and learning in public.
 ## Infrastructure shipped
 
 - **[SiyerTakvim](https://github.com/HuseyinEnesYilmaz00/SiyerTakvim)** — Siyer Takvim — Manevi gelişimi planlamayı, ibadetleri takip etmeyi ve küçük ama sürdürülebilir adımlarla kalıcı kulluk alışkanlıkları kazanmayı amaçlayan dijital bir yol arkadaşı. · ⭐ 0
-- **[Programmer](https://github.com/HuseyinEnesYilmaz00/Programmer)** — Programmer · ⭐ 0
 - **[SVOSB](https://github.com/HuseyinEnesYilmaz00/SVOSB)** — Siyer Vakfı Öğrenci Bilgi Sistemi — Çağın Musabları, Çağın Esmaları ve Siyer Akademi programları için öğrenci yönetim platformu · ⭐ 0
 
 ## Platform toolkit
